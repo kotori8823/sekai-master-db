@@ -1,16 +1,16 @@
 {
-  "app_version": "7.1.0",
-  "app_hash": "833770f2-7169-40b3-bb69-c0d27f312156",
-  "data_version": "7.1.0.100",
+  "app_version": "7.1.1",
+  "app_hash": "6db704c5-ef80-4920-b7a4-bbddb7478093",
+  "data_version": "7.1.0.102",
   "asset_version": "7.1.0.100",
   "asset_hash": "031ee347-8f39-4d65-91c1-00a91ad08f1d",
   "suitemaster_path": [
-    "suitemasterfile/7.1.0.100/00_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/01_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/02_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/03_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/04_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/05_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed",
-    "suitemasterfile/7.1.0.100/06_08e620662810dad06ee5752ad8779b9f9f482d8da6c36a34c27e44652f1347ed"
+    "suitemasterfile/7.1.0.102/00_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/01_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/02_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/03_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/04_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/05_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48",
+    "suitemasterfile/7.1.0.102/06_a328b13e5b89cfe0febd6344ea6e816ed03682762978ae32964849fe63da2b48"
   ]
 }
